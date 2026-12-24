@@ -1,3 +1,4 @@
+
 const mysql = require('mysql2/promise');
 
 const pool = mysql.createPool({
@@ -10,6 +11,7 @@ const pool = mysql.createPool({
   connectionLimit: 10,
   queueLimit: 0,
   namedPlaceholders: true,
+  allowPublicKeyRetrieval: true,
 });
 
 async function checkDbConnection() {
