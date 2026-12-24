@@ -13,7 +13,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/Vennilavanguvi/BlogReact.git'
+                    url: 'https://github.com/akc1752000-boop/BlogReact.git'
             }
         }
 
