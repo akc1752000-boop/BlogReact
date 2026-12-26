@@ -1,0 +1,6 @@
+.env
+.envs
+coverage/
+node_modules/
+*.log
+.npmrc

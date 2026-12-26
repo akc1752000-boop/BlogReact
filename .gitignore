@@ -10,3 +10,8 @@ coverage/
 *.log
 .DS_Store
 /backend/.envs
+
+# Local backup files - do not commit
+frontend/Dockerfile.backup
+frontend/Dockerfile.v4-backup
+frontend/nginx.conf.backup
