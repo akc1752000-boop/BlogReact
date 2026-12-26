@@ -125,5 +125,6 @@ from a Jenkins credential store.
 
 The UI ("Marginal") is a custom-built design system, not a component-library
 default: a paper-grain background, Fraunces/Inter/IBM Plex Mono type pairing,
+Jenkins SCM polling automatic trigger test - Dec 26 2026
 moss-and-rust accent ink, and a signature **reading-spine** scroll-progress
 ruler on article pages. All tokens live in `frontend/src/index.css`.
